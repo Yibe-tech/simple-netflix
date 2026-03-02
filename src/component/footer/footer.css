@@ -1,0 +1,35 @@
+.outer_footer {
+  background-color: #111;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.all_footer {
+  align-items: center;
+  width: 80vw;
+  margin: 0 auto;
+}
+ul {
+  list-style: none;
+}
+.top_footer ul {
+  display: flex;
+  color: white;
+}
+.top_footer ul li {
+  margin-right: 2vw;
+}
+.footer_row {
+  display: flex;
+  justify-content: space-between;
+  color: rgb(148, 132, 132);
+  font-size: 15px;
+}
+.bottom_footer ul {
+  display: flex;
+  justify-content: space-between;
+  color: rgb(148, 132, 132);
+  font-size: 12px;
+}
+
+:root{
+  background-color:#111;
+}

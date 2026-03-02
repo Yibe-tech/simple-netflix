@@ -1,0 +1,50 @@
+.banner{
+	position: relative;
+    height: 80vh;
+    color:white;
+    object-fit: contain;
+	font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+	margin-bottom: 10px;
+}
+.banner_container{
+    margin-left: 30px;
+    align-items: center;
+    padding-top: 30vh;
+	height: 190px;
+}
+.banner_button{
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    outline: none;
+    font-size: 1.2rem;
+    border-radius: 0.3vw;
+    font-weight: 700;
+	border-radius: 0.3vw;
+	padding-left: 2rem;
+	padding-right: 2rem;
+	padding-top: 0.5rem;
+	padding-bottom: 0.5rem;
+	margin-right: 1rem;
+	background-color: rgb(51, 51, 51, 0.5);
+}
+.banner_button:hover {
+	color: #000;
+	background-color: #c6c6c6;
+	transition: all 0.2s;
+}
+.banner_description{
+    width: 33vw;
+}
+.banner_fadeBottom {
+	position: absolute;
+	  bottom: 0;
+  width: 100%;
+	height: 35vh;
+	background-image: linear-gradient(
+		to bottom,
+		transparent,
+		rgb(37, 37, 37, 0.61),
+		#111
+	);
+}
